@@ -16,4 +16,8 @@
     <project path="vendor/nothing/frogger" name="proprietary_vendor_nothing_frogger" remote="froggerlabs" revision="17.0" />
 
     <project path="hardware/nothing" name="android_hardware_nothing" remote="froggerlabs" revision="17.0" />
+
+    <!-- crDroid frameworks/av plus the media.offline service used by the Nothing Camera -->
+    <remove-project name="crdroidandroid/android_frameworks_av" />
+    <project path="frameworks/av" name="android_frameworks_av" remote="froggerlabs" revision="17.0" groups="pdk,sysui-studio" />
 </manifest>
